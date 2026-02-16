@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* OVERLAY KILLER - FORCE NO OVERLAYS EVER */
+.fixed.inset-0,
+[class*="modal"],
+[class*="overlay"],
+[class*="backdrop"],
+[role="dialog"],
+[aria-modal="true"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: -9999 !important;
+}
+
+body {
+  overflow: auto !important;
+  position: static !important;
+  pointer-events: auto !important;
+}
+
+button, a, input, select, textarea {
+  pointer-events: auto !important;
+}
